@@ -1,20 +1,18 @@
-# Business Website Demo
+# IRONCLAD AUTO CARE
 
-A portfolio of responsive small-business website demos built with plain HTML, CSS, and JavaScript.
+A responsive, single-page auto care website demo built with plain HTML, CSS, and JavaScript.
 
-## Demos
+## Preview
 
-- [IRONCLAD AUTO CARE](index.html) — auto service overview, sample pricing, and estimate request.
-- [Osteria Luna Restaurant](restaurant-demo/index.html) — menu browsing, pickup or delivery cart, and checkout demo.
+Open [index.html](index.html) or enable GitHub Pages for this branch to preview it as a static site.
 
-## Run locally
+## Included
 
-Open a demo's `index.html` in a browser, or enable GitHub Pages for this branch to preview the pages online.
+- Responsive desktop and mobile layouts
+- Services, sample pricing, process, contact, and quote request sections
+- Accessible mobile navigation and form feedback
+- No frameworks, build step, or third-party GitHub Actions
 
-## Notes before real-world use
+## Before using for a real business
 
-The restaurant ordering flow is a front-end demo only. It calculates an order, pickup/delivery choice, sample tax, and delivery fee, but does not collect payment or transmit orders to a restaurant. Connect a real ordering and payment service before launch. The menu, prices, address, and hours are sample content.
-
-The IRONCLAD quote form also does not transmit submissions. Replace its sample contact details, service area, hours, and prices before use. Review image licensing and use approved business photography.
-
-No frameworks, build step, or third-party GitHub Actions are used.
+Replace the sample email, phone number, service area, hours, and starting prices in `index.html`. Connect the quote form to a real inbox or booking service; the current form only demonstrates the interaction and does not send submissions. Review image licensing and replace the sample photography with approved business images.
